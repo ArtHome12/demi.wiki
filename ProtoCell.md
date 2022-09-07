@@ -9,9 +9,11 @@
 
 Для её осуществления нужен сероводород (он выделяется из вулканических газов [wiki](http://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D1%80%D0%BE%D0%B2%D0%BE%D0%B4%D0%BE%D1%80%D0%BE%D0%B4) соответственно и из геотерм) и кислород.
 
+Ещё статья https://elementy.ru/nauchno-populyarnaya_biblioteka/436388/Proiskhozhdenie_zhizni_Sleduyushchie_milliardy_let
+
 В первичной атмосфере кислорода не было, современные обитатели геотерм отпадают на роль первых организмов.
 
-Метонагены
+Метаногены
 ---
 
 
